@@ -4,7 +4,7 @@ services:
     # compile OOMs the 2 GB droplet) and loaded onto ktn via `docker load`.
     # Do NOT add a `build:` here — keep it an image reference.
     # Rebuild: see caddy-sablier/Dockerfile.
-    image: ghcr.io/shawnsquire/caddy-sablier:2.10.0-sablier1.13
+    image: ghcr.io/shawnsquire/caddy-sablier:2.11.9-sablier1.13
     # Image is loaded locally on ktn (not in a reachable registry) — never pull.
     pull_policy: never
     container_name: relish_caddy
